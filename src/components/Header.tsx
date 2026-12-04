@@ -34,19 +34,19 @@ export function Header() {
       >
         Pular para o conteúdo
       </a>
-      <div className="relative mx-auto flex h-18 max-w-content items-center justify-between px-5">
-        <nav aria-label="Principal" className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-7 md:flex">
-          {NAV_LINKS.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              className={`text-sm font-semibold transition-colors hover:text-primary ${solid ? 'text-secondary' : 'text-primary-foreground/90'}`}
-            >
-              {link.label}
-            </a>
-          ))}
-        </nav>
-        <div className="ml-auto hidden md:block">
+      <div className="relative mx-auto flex h-18 max-w-content items-center justify-center px-5">
+        <div className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-7 md:flex">
+          <nav aria-label="Principal" className="flex items-center gap-7">
+            {NAV_LINKS.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                className={`text-sm font-semibold transition-colors hover:text-primary ${solid ? 'text-secondary' : 'text-primary-foreground/90'}`}
+              >
+                {link.label}
+              </a>
+            ))}
+          </nav>
           <WhatsAppButton className="!px-5 !py-2.5">Orçamento</WhatsAppButton>
         </div>
         <button
