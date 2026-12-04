@@ -29,7 +29,7 @@ export function Hero() {
             className="mt-6 animate-float-in font-display text-4xl leading-[1.05] font-black tracking-tight text-balance sm:text-5xl md:text-7xl"
             style={{ animationDelay: '80ms' }}
           >
-            Concreto forte para <span className="text-primary">obras que duram</span>.
+            Sua obra merece <span className="text-primary">concreto de verdade</span>.
           </h1>
           <p className="mt-6 max-w-xl animate-float-in text-lg text-primary-foreground/80 md:text-xl" style={{ animationDelay: '160ms' }}>
             Concreto usinado, piso polido e piso sarrafeado com controle de qualidade, entrega pontual e atendimento próximo
