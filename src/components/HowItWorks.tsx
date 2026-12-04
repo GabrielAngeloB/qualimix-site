@@ -22,7 +22,7 @@ export function HowItWorks() {
           id="como-funciona-title"
           light
           compactOnMobile
-          eyebrow="Como funciona"
+          eyebrow={'Como\u00A0funciona'}
           title={
             <>
               Do orçamento à entrega em <span className="text-primary">4 passos</span>
