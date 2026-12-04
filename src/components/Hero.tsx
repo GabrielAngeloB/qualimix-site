@@ -1,4 +1,4 @@
-import { ShieldCheck, Star, Zap } from 'lucide-react'
+import { Star, Zap } from 'lucide-react'
 import { CallMeLink, WhatsAppButton } from './Buttons'
 
 export function Hero() {
@@ -21,15 +21,12 @@ export function Hero() {
 
       <div className="mx-auto grid min-h-[92svh] max-w-content items-center px-5 pt-28 pb-36">
         <div className="max-w-2xl">
-          <span className="inline-flex animate-float-in items-center gap-2 rounded-full border border-primary-foreground/20 bg-primary-foreground/10 px-4 py-1.5 text-xs font-semibold tracking-wider uppercase backdrop-blur">
-            <ShieldCheck className="size-4 text-primary" aria-hidden="true" /> Qualidade em concreto
-          </span>
           <h1
             id="hero-title"
-            className="mt-6 animate-float-in font-display text-4xl leading-[1.05] font-black tracking-tight text-balance sm:text-5xl md:text-7xl"
+            className="mt-0 animate-float-in font-display text-4xl leading-[1.05] font-black tracking-tight text-balance sm:text-5xl md:text-7xl"
             style={{ animationDelay: '80ms' }}
           >
-            Sua obra merece <span className="text-primary">concreto de verdade</span>.
+            Qualidade em <span className="text-primary">concreto.</span>
           </h1>
           <p className="mt-6 max-w-xl animate-float-in text-lg text-primary-foreground/80 md:text-xl" style={{ animationDelay: '160ms' }}>
             Concreto usinado, piso polido e piso sarrafeado com controle de qualidade, entrega pontual e atendimento próximo
