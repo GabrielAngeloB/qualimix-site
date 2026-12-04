@@ -2,7 +2,6 @@ import { useEffect, useState } from 'react'
 import { Menu, X } from 'lucide-react'
 import { NAV_LINKS } from '../content/site'
 import { WhatsAppButton } from './Buttons'
-import { Logo } from './Logo'
 
 export function Header() {
   const [scrolled, setScrolled] = useState(false)
@@ -36,10 +35,7 @@ export function Header() {
         Pular para o conteúdo
       </a>
       <div className="mx-auto flex h-18 max-w-content items-center justify-between px-5">
-        <a href="#topo" aria-label="Qualimix — início" className="text-xl">
-          <Logo inverted={!solid} />
-        </a>
-        <nav aria-label="Principal" className="hidden items-center gap-7 md:flex">
+        <nav aria-label="Principal" className="hidden items-center gap-7 md:ml-auto md:mr-7 md:flex">
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
