@@ -18,12 +18,12 @@ export function SectionHeading({
   return (
     <div className={`mx-auto max-w-2xl text-center ${compactOnMobile ? 'mb-10 sm:mb-14' : 'mb-14'}`}>
       <span
-        className={`inline-flex items-center gap-2 whitespace-nowrap rounded-full px-4 py-1.5 text-xs font-bold tracking-[0.2em] uppercase ${
+        className={`inline-flex w-max max-w-none flex-nowrap items-center gap-2 rounded-full px-4 py-1.5 text-xs font-bold tracking-[0.2em] uppercase ${
           light ? 'bg-primary-foreground/10 text-primary-foreground' : 'bg-primary/10 text-primary'
         }`}
       >
-        <span className="size-1.5 rounded-full bg-primary" aria-hidden="true" />
-        {eyebrow}
+        <span className="size-1.5 shrink-0 rounded-full bg-primary" aria-hidden="true" />
+        <span className="whitespace-nowrap">{eyebrow}</span>
       </span>
       <h2
         id={id}
