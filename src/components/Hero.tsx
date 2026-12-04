@@ -1,5 +1,6 @@
 import { Star, Zap } from 'lucide-react'
 import { CallMeLink, WhatsAppButton } from './Buttons'
+import { Logo } from './Logo'
 
 export function Hero() {
   return (
@@ -23,10 +24,10 @@ export function Hero() {
         <div className="max-w-2xl">
           <h1
             id="hero-title"
-            className="mt-0 animate-float-in font-display text-4xl leading-[1.05] font-black tracking-tight text-balance sm:text-5xl md:text-7xl"
+            className="mt-0 animate-float-in text-[2.25rem] leading-none sm:text-[2.75rem] md:text-[3.25rem] lg:text-[3.5rem]"
             style={{ animationDelay: '80ms' }}
           >
-            Qualidade em <span className="text-primary">concreto.</span>
+            <Logo inverted />
           </h1>
           <p className="mt-6 max-w-xl animate-float-in text-lg text-primary-foreground/80 md:text-xl" style={{ animationDelay: '160ms' }}>
             Concreto usinado, piso polido e piso sarrafeado com controle de qualidade, entrega pontual e atendimento próximo
