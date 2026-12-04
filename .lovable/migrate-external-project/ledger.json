@@ -1,0 +1,13 @@
+[
+  {"capability": "landing page code, content, images", "source": "React + Vite SPA", "outcome": "migrate", "status": "verified", "next_action": null},
+  {"capability": "schema (leads, crm_outbox, crm_sync_attempts)", "source": "Postgres migration", "outcome": "migrate", "status": "migrated", "next_action": null},
+  {"capability": "existing lead records", "source": "self-hosted Postgres", "outcome": "migrate", "status": "pending", "next_action": "user to export leads as CSV/JSON, or skip"},
+  {"capability": "auth identities", "source": "none (no user accounts)", "outcome": "not_applicable", "status": "verified", "next_action": null},
+  {"capability": "lead intake API POST /api/leads", "source": "Hono", "outcome": "migrate to /api/public/leads", "status": "migrated", "next_action": null},
+  {"capability": "admin API (stats, crm-sync, requeue)", "source": "Hono /api/admin/*", "outcome": "migrate to /api/public/admin/*", "status": "migrated", "next_action": "ADMIN_API_TOKEN secret"},
+  {"capability": "CRM delivery outbox", "source": "external CRM (contract undefined, unconfigured)", "outcome": "preserve", "status": "pending", "next_action": "CRM_API_URL / CRM_API_TOKEN when CRM exists"},
+  {"capability": "periodic CRM sync worker", "source": "setInterval worker", "outcome": "inline sync after each lead + admin endpoint", "status": "migrated", "next_action": "add schedule once CRM configured"},
+  {"capability": "in-memory per-IP burst limiter", "source": "Hono middleware", "outcome": "dropped (stateless runtime); DB phone/IP limits kept", "status": "accepted", "next_action": null},
+  {"capability": "IP hashing secret", "source": "IP_HASH_SECRET", "outcome": "preserve", "status": "migrated", "next_action": null},
+  {"capability": "docker/pglite dev tooling", "source": "local dev", "outcome": "not_applicable", "status": "accepted", "next_action": null}
+]
