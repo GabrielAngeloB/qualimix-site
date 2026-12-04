@@ -34,8 +34,8 @@ export function Header() {
       >
         Pular para o conteúdo
       </a>
-      <div className="mx-auto flex h-18 max-w-content items-center justify-between px-5">
-        <nav aria-label="Principal" className="hidden items-center gap-7 md:ml-auto md:mr-7 md:flex">
+      <div className="relative mx-auto flex h-18 max-w-content items-center justify-between px-5">
+        <nav aria-label="Principal" className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-7 md:flex">
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
@@ -46,12 +46,12 @@ export function Header() {
             </a>
           ))}
         </nav>
-        <div className="hidden md:block">
+        <div className="ml-auto hidden md:block">
           <WhatsAppButton className="!px-5 !py-2.5">Orçamento</WhatsAppButton>
         </div>
         <button
           type="button"
-          className={`grid size-11 place-items-center rounded-full md:hidden ${solid ? 'text-secondary' : 'text-primary-foreground'}`}
+          className={`ml-auto grid size-11 place-items-center rounded-full md:hidden ${solid ? 'text-secondary' : 'text-primary-foreground'}`}
           aria-expanded={open}
           aria-controls="menu-mobile"
           aria-label={open ? 'Fechar menu' : 'Abrir menu'}
