@@ -8,12 +8,9 @@ export function FinalCta() {
         <div className="absolute -top-20 -left-20 size-72 rounded-full bg-primary-foreground/10" aria-hidden="true" />
         <div className="absolute -right-16 -bottom-24 size-80 rounded-full bg-black/15" aria-hidden="true" />
         <div className="relative">
-          <h2 id="cta-title" className="font-display text-3xl font-black tracking-tight text-balance md:text-5xl">
-            Sua obra merece concreto de verdade.
-          </h2>
-          <p className="mx-auto mt-4 max-w-xl text-lg text-primary-foreground/85">
+          <h2 id="cta-title" className="mx-auto max-w-2xl font-display text-2xl font-black tracking-tight text-balance md:text-4xl">
             Fale agora com a Qualimix e receba seu orçamento sem compromisso.
-          </p>
+          </h2>
           <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <WhatsAppButton variant="white">{PHONE_DISPLAY}</WhatsAppButton>
             <CallMeLink />
